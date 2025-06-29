@@ -1,0 +1,172 @@
+/* General reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body and font settings */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* Header */
+h1 {
+    text-align: center;
+    font-size: 36px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+/* Section styling */
+h3 {
+    font-size: 24px;
+    color: #34495e;
+    margin-bottom: 10px;
+}
+
+#yp{
+    position: absolute;
+    left: 50%;
+    top: 16%;
+
+}
+
+/* Paragraph styling for the results */
+p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+
+/* Passage container */
+#originalPassage {
+    text-align: left;
+    direction: ltr;
+    max-width: 45%;
+    font-size: 18px;
+    color: #2c3e50;
+    background-color: #ecf0f1;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+}
+
+#typedPassage {
+    text-align: left;
+    direction: ltr;
+    position: absolute;
+    top: 23%;
+    left: 50%;
+    max-width: 45%;
+    font-size: 18px;
+    color: #2c3e50;
+    background-color: #ecf0f1;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+
+}
+
+
+/* Buttons Styling */
+button {
+    background-color: #3498db;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+    margin-right: 10px;
+    display: inline-block;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+/* Edit Container */
+#editContainer {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #ecf0f1;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+#editTypedPassageArea {
+    width: 100%;
+    height: 250px; /* Adjusted height */
+    padding: 15px;
+    font-size: 16px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #bdc3c7;
+    resize: none; /* Prevent resizing */
+}
+
+/* Restart and Edit button container */
+button#restartBtn {
+    background-color: #e67e22; /* Orange for restart */
+    margin-top: 30px;
+}
+
+button#editBtn {
+    background-color: #1abc9c; /* Green for edit */
+}
+
+button#editBtn:hover {
+    background-color: #16a085;
+}
+
+button#restartBtn:hover {
+    background-color: #d35400;
+}
+
+/* Layout Adjustments */
+div {
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+.correct-word {
+    color: green;
+}
+
+.incorrect-word {
+    color: rgb(255, 157, 0);
+    font-weight: bold;
+}
+
+/* Specific styles for highlighted incorrect and correct words */
+.correct-word {
+    color: #27ae60; /* Green */
+}
+
+
+/* General link styling */
+a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}

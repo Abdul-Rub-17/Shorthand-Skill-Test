@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shorthand Skill Test</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <h1>Shorthand Skill Test</h1>
+
+  <!-- Step 1: Select Passage -->
+  <div id="step1">
+    <h3>Select Your Passage:</h3>
+
+    <label for="yearDropdown">Select Year:</label>
+    <select id="yearDropdown">
+      <option value="">-- Select Year --</option>
+    </select>
+
+    <label for="monthDropdown">Select Month:</label>
+    <select id="monthDropdown" disabled>
+      <option value="">-- Select Month --</option>
+    </select>
+
+    <label for="exerciseDropdown">Select Exercise:</label>
+    <select id="exerciseDropdown" disabled>
+      <option value="">-- Select Exercise --</option>
+    </select>
+
+    <br /><br />
+    <button id="loadPassageBtn" disabled>Load Passage</button>
+  </div>
+
+  <!-- Step 2: Show Passage & Voice Speed -->
+  <div id="step2" style="display: none;">
+    <h3>Loaded Passage:</h3>
+    <div id="originalPassage" style="white-space: pre-wrap; background: #eee; padding: 10px; border-radius: 8px;"></div>
+
+    <br>
+
+    <label for="speedOption">Select Voice Speed (WPM):</label>
+    <select id="speedOption">
+      <option value="60" selected>60 WPM</option>
+      <option value="80">80 WPM</option>
+      <option value="100">100 WPM</option>
+      <option value="120">120 WPM</option>
+    </select>
+
+    <label for="voiceSelect">Select Voice:</label>
+    <select id="voiceSelect"></select>
+    <br><br>
+
+    <label for="timeSelect">Select Time Duration:</label>
+    <select id="timeSelect" required>
+      <option value="">-- Select Time --</option>
+      <option value="15">15 Minutes</option>
+      <option value="30">30 Minutes</option>
+      <option value="35">35 Minutes</option>
+    </select>
+
+    <br><br>
+    <button id="startListeningBtn">Start Listening</button>
+  </div>
+
+  <div id="countdownDisplay" style="font-size: 20px; color: red; margin-top: 10px;"></div>
+
+
+  <!-- Step 3: Typing Test -->
+  <div id="step3" style="display: none;">
+    <h3>Start Typing:</h3>
+    <textarea id="userTypedText" class="input-field" placeholder="Start typing..."></textarea>
+    <br>
+    <button id="submitBtn">Submit</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+
+</html>
